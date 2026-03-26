@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690771343334",
+    "project_id": "enco-41e4c",
+    "storage_bucket": "enco-41e4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690771343334:android:11b65cac5df3b8f3a24827",
+        "android_client_info": {
+          "package_name": "com.ssafy.enco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiSKMga24FbWVRq3K5z6EbDnmOCqlWb64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
